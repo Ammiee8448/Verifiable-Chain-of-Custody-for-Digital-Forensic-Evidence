@@ -1,0 +1,43 @@
+[project]
+name = 'Verifiable-Chain-of-Custody-for-Digital-Forensic-Evidence'
+description = ''
+authors = []
+telemetry = false
+cache_dir = '.\.cache'
+requirements = []
+[contracts.case-registry]
+path = 'contracts/case-registry.clar'
+clarity_version = 3
+epoch = '3.2'
+
+[contracts.chain-of-custody]
+path = 'contracts/chain-of-custody.clar'
+clarity_version = 3
+epoch = '3.2'
+
+[contracts.custody-roles]
+path = 'contracts/custody-roles.clar'
+clarity_version = 3
+epoch = '3.2'
+
+[contracts.evidence-item]
+path = 'contracts/evidence-item.clar'
+clarity_version = 3
+epoch = '3.2'
+
+[contracts.evidence-transfer]
+path = 'contracts/evidence-transfer.clar'
+clarity_version = 3
+epoch = 'latest'
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
